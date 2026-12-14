@@ -1,5 +1,5 @@
 {% set name = "egobox" %}
-{% set version = "1.2.0" %}
+{% set version = "1.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: c8b44f0718f015534bbf3ab4c00429ff1c63905d800e2fc4d9781dea7128ba6c
+  sha256: 554786d973b71743a2d58f51615ead8c95a99879457b63883ad020bc9c4e98f1
 
 build:
   skip: true  # [py<38 or python_impl == 'pypy']
